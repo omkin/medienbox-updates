@@ -1,6 +1,6 @@
 {
-    "apk":  "https://github.com/omkin/App-Releases/releases/download/medienbox-v6/Medienbox.apk",
-    "versionCode":  6,
-    "versionName":  "1.5",
-    "notes":  "Instagram-Videos mit getrennter Bild- und Tonspur werden wieder gespeichert."
+    "apk":  "https://github.com/omkin/App-Releases/releases/download/medienbox-v7/Medienbox.apk",
+    "versionCode":  7,
+    "versionName":  "1.6",
+    "notes":  "Ausschnitt laden: bei Videos über 7 Minuten Von/Bis wählen. Downloads lassen sich abbrechen, Reste werden gelöscht."
 }
