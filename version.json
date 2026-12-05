@@ -1,6 +1,6 @@
 {
-    "apk":  "https://github.com/omkin/App-Releases/releases/download/medienbox-v8/Medienbox.apk",
     "versionCode":  8,
     "versionName":  "1.7",
-    "notes":  "YouTube-Videos, die "
+    "apk":  "https://github.com/omkin/App-Releases/releases/download/medienbox-v8/Medienbox.apk",
+    "notes":  "YouTube-Videos mit der Meldung \"This video is not available\" lassen sich wieder erkennen (yt-dlp 2026.11.23)."
 }
