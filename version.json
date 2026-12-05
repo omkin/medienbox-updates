@@ -1,6 +1,6 @@
 {
-    "apk":  "https://github.com/omkin/App-Releases/releases/download/medienbox-v7/Medienbox.apk",
-    "versionCode":  7,
-    "versionName":  "1.6",
-    "notes":  "Ausschnitt laden: bei Videos über 7 Minuten Von/Bis wählen. Downloads lassen sich abbrechen, Reste werden gelöscht."
+    "apk":  "https://github.com/omkin/App-Releases/releases/download/medienbox-v8/Medienbox.apk",
+    "versionCode":  8,
+    "versionName":  "1.7",
+    "notes":  "YouTube-Videos, die "
 }
