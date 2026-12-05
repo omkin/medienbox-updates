@@ -1,6 +1,6 @@
 {
-    "versionCode":  8,
-    "versionName":  "1.7",
-    "apk":  "https://github.com/omkin/App-Releases/releases/download/medienbox-v8/Medienbox.apk",
-    "notes":  "YouTube-Videos mit der Meldung \"This video is not available\" lassen sich wieder erkennen (yt-dlp 2026.11.23)."
+    "apk":  "https://github.com/omkin/App-Releases/releases/download/medienbox-v9/Medienbox.apk",
+    "versionCode":  9,
+    "versionName":  "1.8",
+    "notes":  "Die Kopfzeile liegt nicht mehr unter der Statusleiste. Die App-Version steht jetzt oben und in den Einstellungen."
 }
