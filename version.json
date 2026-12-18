@@ -1,6 +1,6 @@
 {
-    "apk":  "https://github.com/omkin/App-Releases/releases/download/medienbox-v9/Medienbox.apk",
-    "versionCode":  9,
-    "versionName":  "1.8",
-    "notes":  "Die Kopfzeile liegt nicht mehr unter der Statusleiste. Die App-Version steht jetzt oben und in den Einstellungen."
+  "notes": "Medienbox 2.0 mit neuer Oberfläche, Hell- und Dunkelmodus, dauerhafter Mediathek, Suche und Favoriten. TikTok und X in den Konten, verbesserte Fehlerhinweise und Wiederholung einzelner Downloads.",
+  "versionCode": 10,
+  "apk": "https://github.com/omkin/App-Releases/releases/download/medienbox-v10/Medienbox.apk",
+  "versionName": "2.0"
 }
