@@ -1,6 +1,6 @@
 {
-  "notes": "Medienbox 2.0 mit neuer Oberfläche, Hell- und Dunkelmodus, dauerhafter Mediathek, Suche und Favoriten. TikTok und X in den Konten, verbesserte Fehlerhinweise und Wiederholung einzelner Downloads.",
-  "versionCode": 10,
-  "apk": "https://github.com/omkin/App-Releases/releases/download/medienbox-v10/Medienbox.apk",
-  "versionName": "2.0"
+  "notes": "Nach dem Download direkt auf Teilen tippen. Auch neben jeder gespeicherten Datei gibt es jetzt ein Teilen-Symbol. Die neueste Datei ist farbig hervorgehoben.",
+  "versionName": "2.1",
+  "apk": "https://github.com/omkin/App-Releases/releases/download/medienbox-v11/Medienbox.apk",
+  "versionCode": 11
 }
